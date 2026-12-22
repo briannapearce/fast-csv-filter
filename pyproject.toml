@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fast-csv-filter"
+version = "0.6.8"
+description = "Lightweight Python CLI utility (174ba3) for csv filter with clean stdout formatting."
+authors = [{ name = "briannapearce" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
